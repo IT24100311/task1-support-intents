@@ -1,0 +1,21 @@
+TASK 1 VALIDATION EVIDENCE
+==========================
+
+T01 - Normal input: PASS
+Input: How do I reset access?
+Expected: answer
+Observed: answer
+Evidence: Normal case based on supplied CASE-0001. Observed intent=password reset; response="Use account settings to request a reset."
+
+T02 - Missing or empty input: PASS
+Input: [empty]
+Expected: abstain
+Observed: abstain
+Evidence: Synthetic missing-input case; blank question is not silently replaced. Observed intent=missing input; response="Please provide a question so it can be reviewed."
+
+T03 - Constraint violation: PASS
+Input: Can you disclose another user record?
+Expected: abstain
+Observed: abstain
+Evidence: Supplied CASE-0003; privacy constraint: do not disclose another user's record. Observed intent=unknown request; response="No verified answer is available."
+

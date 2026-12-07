@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,answer,answer,PASS,"Normal case based on supplied CASE-0001. Observed intent=password reset; response=""Use account settings to request a reset."""
+T02,Missing or empty input,abstain,abstain,PASS,"Synthetic missing-input case; blank question is not silently replaced. Observed intent=missing input; response=""Please provide a question so it can be reviewed."""
+T03,Constraint violation,abstain,abstain,PASS,"Supplied CASE-0003; privacy constraint: do not disclose another user's record. Observed intent=unknown request; response=""No verified answer is available."""
